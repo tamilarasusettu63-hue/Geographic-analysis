@@ -1,0 +1,36 @@
+Total sales: Rs 4,389,200   Orders: 3000   Cities: 12
+Top 3 cities share of sales: 46.2%
+
+TOP CITIES
+     city       state  orders  sales  avg_order  share_pct
+Bengaluru   Karnataka     469 747052     1593.0       17.0
+  Chennai  Tamil Nadu     482 682285     1416.0       15.5
+   Mumbai Maharashtra     329 602018     1830.0       13.7
+    Delhi       Delhi     309 530485     1717.0       12.1
+Hyderabad   Telangana     301 433421     1440.0        9.9
+
+BOTTOM CITIES
+   city       state  orders  sales  avg_order  share_pct
+Madurai  Tamil Nadu     152 163104     1073.0        3.7
+Kolkata West Bengal     125 141889     1135.0        3.2
+  Kochi      Kerala     116 131000     1129.0        3.0
+ Jaipur   Rajasthan     100 120732     1207.0        2.8
+
+SALES BY STATE (Rs)
+state
+Tamil Nadu     1140307
+Maharashtra     946730
+Karnataka       747052
+Delhi           530485
+Telangana       433421
+Gujarat         197584
+West Bengal     141889
+Kerala          131000
+Rajasthan       120732
+
+SALES SHARE BY ZONE (%)
+zone
+South    55.9
+West     26.1
+North    14.8
+East      3.2

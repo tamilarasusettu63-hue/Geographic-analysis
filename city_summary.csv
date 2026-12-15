@@ -1,0 +1,13 @@
+city,state,zone,lat,lon,orders,customers,sales,avg_order,share_pct
+Bengaluru,Karnataka,South,12.97,77.59,469,388,747052,1593.0,17.0
+Chennai,Tamil Nadu,South,13.08,80.27,482,392,682285,1416.0,15.5
+Mumbai,Maharashtra,West,19.08,72.88,329,289,602018,1830.0,13.7
+Delhi,Delhi,North,28.61,77.21,309,272,530485,1717.0,12.1
+Hyderabad,Telangana,South,17.39,78.49,301,263,433421,1440.0,9.9
+Pune,Maharashtra,West,18.52,73.86,225,199,344712,1532.0,7.9
+Coimbatore,Tamil Nadu,South,11.02,76.96,227,205,294918,1299.0,6.7
+Ahmedabad,Gujarat,West,23.02,72.57,165,152,197584,1197.0,4.5
+Madurai,Tamil Nadu,South,9.92,78.12,152,148,163104,1073.0,3.7
+Kolkata,West Bengal,East,22.57,88.36,125,119,141889,1135.0,3.2
+Kochi,Kerala,South,9.93,76.27,116,110,131000,1129.0,3.0
+Jaipur,Rajasthan,North,26.91,75.79,100,99,120732,1207.0,2.8
